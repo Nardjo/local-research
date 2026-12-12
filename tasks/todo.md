@@ -1,5 +1,11 @@
 # Todo
 
+## Docker + Brave
+
+- [x] Rebuild and start the local-research container on OrbStack
+- [x] Verify `/health` and a sample search URL
+- [x] Give Brave custom search engine URLs
+
 ## Commit and push
 
 - [x] Revoir le statut Git et le perimetre du commit.

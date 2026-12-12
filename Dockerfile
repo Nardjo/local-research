@@ -61,9 +61,10 @@ RUN CGO_ENABLED=0 GOOS=linux go build -o local-research .
 # Final stage
 FROM alpine:latest
 
-# Install ca-certificates and Chrome dependencies for HTTPS requests
+# Install ca-certificates, wget (compose healthcheck), and Chrome dependencies
 RUN apk --no-cache add \
     ca-certificates \
+    wget \
     chromium \
     nss \
     freetype \
